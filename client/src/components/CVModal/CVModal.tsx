@@ -40,13 +40,13 @@ export default function CVModal({ isOpen, onClose }: CVModalProps) {
 				</button>
 				<div className="cv-viewer">
 					<img
-						src="/CV-DEBAS-Romain.jpg"
+						src="/DEBAS-ROMAIN.jpg"
 						alt="CV de Romain Debas"
 						className="cv-image"
 					/>
 				</div>
 				<div className="modal-footer">
-					<a href="/CV-DEBAS-Romain.jpg" download className="cv-btn download">
+					<a href="/DEBAS-ROMAIN.jpg" download className="cv-btn download">
 						Télécharger
 					</a>
 				</div>

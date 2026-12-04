@@ -38,19 +38,6 @@ export default function Hero() {
 						/>
 						<span>GitHub</span>
 					</a>
-					<a
-						href="https://www.linkedin.com/in/romain-debas/"
-						target="_blank"
-						rel="noreferrer"
-						className="social-link"
-					>
-						<img
-							src="/Socials/linkedin.png"
-							alt="Linkedin"
-							className="social-icon"
-						/>
-						<span>LinkedIn</span>
-					</a>
 				</div>
 			</div>
 		</section>
