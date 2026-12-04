@@ -68,19 +68,6 @@ export default function Contact() {
 							/>
 							<span className="social-text">GitHub</span>
 						</a>
-						<a
-							href="https://www.linkedin.com/in/romain-debas/"
-							target="_blank"
-							rel="noreferrer"
-							className="social-link"
-						>
-							<img
-								src="/Socials/linkedin.png"
-								alt="Linkedin"
-								className="social-icon"
-							/>
-							<span className="social-text">LinkedIn</span>
-						</a>
 					</div>
 				</div>
 
